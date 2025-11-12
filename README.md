@@ -1,6 +1,7 @@
 1. Database
    Database sử dụng: MySQL
    SQL queries sử dụng:
+
 CREATE DATABASE IF NOT EXISTS qlnhansu CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 USE qlnhansu;

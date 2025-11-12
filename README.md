@@ -18,9 +18,12 @@ CREATE TABLE IF NOT EXISTS Users (
 INSERT INTO Users (admin_email, admin_password, images) VALUES
                                                             ('admin@example.com', 'password123', 'default-avatar.png'),
                                                             ('user1@example.com', 'pass456', 'avatar1.png');
+
 2. Extension sử dụng: MySQli
+
 3. Lưu ý: Phải enable extension gd trong file PHP.ini
   tìm file chua PHP -> tìm file PHP.ini -> tìm dòng ";extension=gd" -> xóa ";"
+
 4. Những phần sử dụng AI
 - Frontend
 - Upload.php để xử lý khi đưa ảnh dạng file vào
